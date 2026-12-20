@@ -21,7 +21,7 @@ module tb();
     #20;
     rst = 0;
     en = 1;
-    #5
+  
     @(posedge clk)
     in = 1;
 
@@ -38,7 +38,7 @@ module tb();
     in = 1;
 
     @(posedge clk)
-    enable = 0;
+    en = 0;
 
     @(posedge clk)
     in = 1;
@@ -49,7 +49,7 @@ module tb();
     in = 1;
 
      @(posedge clk)
-    enable = 1;
+    en = 1;
 
     @(posedge clk)
     in = 1;
@@ -62,6 +62,6 @@ module tb();
     
     #20;
     
-    $finish
+    $finish;
   end
 endmodule
